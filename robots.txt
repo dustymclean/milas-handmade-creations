@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://milashandamdecreations.pixiespantry.com/sitemap.xml
